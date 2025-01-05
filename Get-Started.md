@@ -1,0 +1,1 @@
+After you cloned the Repo you need to customize it to your Acvtivity and your needs 
